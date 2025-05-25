@@ -1,7 +1,12 @@
-# 🚀 macOS Flutter 개발 환경 설정 가이드 (필수 요소 사전 설치됨 기준)
-
-> ✅ 사전 설치 완료: Homebrew / iTerm2 / Oh My Zsh / Git + SSH / VS Code  
-> ⛳ 목표: Flutter SDK + iOS(Xcode) + Android Studio 완전 구성
+### 🔥 사전 설치 리스트
+- [x] Homebrew
+- [x] VS Code 
+### 🔍 Optional
+- [ ] iTerm2
+- [ ] Oh My Zsh
+- [ ] Git + SSH
+ 
+> ⛳ 목표: Flutter SDK + iOS(Xcode) + Android Studio + Web 구성
 
 
 ## ✅ 1. Flutter SDK 설치 및 PATH 등록
@@ -60,17 +65,8 @@ brew install --cask android-studio
 
 Android Studio 실행 후:
 
-- SDK Manager → Android SDK, cmdline-tools, platform-tools 설치
-- 환경변수 등록 (필요 시):
-
-```bash
-echo 'export ANDROID_HOME=$HOME/Library/Android/sdk' >> ~/.zshrc
-echo 'export PATH=$PATH:$ANDROID_HOME/emulator' >> ~/.zshrc
-echo 'export PATH=$PATH:$ANDROID_HOME/tools' >> ~/.zshrc
-echo 'export PATH=$PATH:$ANDROID_HOME/tools/bin' >> ~/.zshrc
-echo 'export PATH=$PATH:$ANDROID_HOME/platform-tools' >> ~/.zshrc
-source ~/.zshrc
-```
+- Setting → SDK 검색 → cmdline-tools 설치
+<img width="1094" alt="스크린샷 2025-05-25 오후 5 16 01" src="https://github.com/user-attachments/assets/fdf41751-57ac-46c7-8f88-60c614bf21e8" />
 
 Android SDK 라이선스 동의:
 
@@ -103,6 +99,12 @@ flutter doctor -v
 
 
 ## 📌 참고
+
+- Flutter 패키지 경로:
+
+  ```text
+  which flutter
+  ```
 
 - Flutter 패키지 캐시 경로:
 
