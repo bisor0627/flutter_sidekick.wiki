@@ -1,6 +1,4 @@
-# 🏗️ Flutter 프로젝트 생성 가이드 (`flutter create` 명령어 설명)
-
-Flutter 프로젝트를 생성하기 위한 명령어 `flutter create`에 대한 실용적인 안내입니다.  
+Flutter 프로젝트를 생성하기 위한 명령어 `flutter create`에 대한 안내입니다.  
 Swift 개발자가 Flutter 학습을 시작할 때, 가장 먼저 접하게 되는 명령입니다.
 
 ## ✅ 기본 명령어
